@@ -1,0 +1,7 @@
+{
+  "name": "admin-apk",
+  "dependencies": {},
+  "extensions": {
+    "uni-cloud-jql": {}
+  }
+}

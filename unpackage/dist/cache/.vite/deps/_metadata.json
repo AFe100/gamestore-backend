@@ -1,0 +1,15 @@
+{
+  "hash": "f0231e54",
+  "configHash": "9c9e10ab",
+  "lockfileHash": "77e218ff",
+  "browserHash": "840a8cdc",
+  "optimized": {
+    "dayjs": {
+      "src": "../../../../../node_modules/dayjs/dayjs.min.js",
+      "file": "dayjs.js",
+      "fileHash": "5770a99c",
+      "needsInterop": true
+    }
+  },
+  "chunks": {}
+}

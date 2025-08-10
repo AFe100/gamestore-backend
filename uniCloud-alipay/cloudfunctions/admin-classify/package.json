@@ -1,0 +1,7 @@
+{
+  "name": "admin-classify",
+  "dependencies": {},
+  "extensions": {
+    "uni-cloud-jql": {}
+  }
+}
